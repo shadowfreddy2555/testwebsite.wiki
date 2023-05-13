@@ -4,7 +4,7 @@ lets begin!
 
 1.So go to the gh-pages branch
 
-2.then press code the green button and press download zip 
+2.then press "code" its the green button and press download zip 
 
 3.then open the directory where it downloaded it (or if u needed to select it then go to that directory)
 
