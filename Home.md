@@ -8,7 +8,7 @@ lets begin!
 
 3.then open the directory where it downloaded it (or if u needed to select it then go to that directory)
 
- 4. then right click on the zip file and click unzip (or "unzip all") 
+4. then right click on the zip file and click unzip (or "unzip all") 
 
 5.then put thoose in a folder if its not in a folder alredy 
 
